@@ -1,0 +1,22 @@
+:root {
+  color-scheme: dark;
+  --fundo: #10131f;
+  --painel: #191f30;
+  --painel-hover: #20283c;
+  --borda: #2b354d;
+  --texto: #f3f5fb;
+  --suave: #a2acc5;
+  --alerta: #ff9b8a;
+  --acento: #c9c3b6;
+  --raio: 18px;
+  --fonte-titulo: "Bricolage Grotesque", system-ui, sans-serif;
+  --fonte-texto: "Instrument Sans", system-ui, sans-serif;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+html { min-width: 320px; scroll-behavior: smooth; }
+body { margin: 0; -webkit-tap-highlight-color: transparent; }
+button, input { font: inherit; }
+button { -webkit-appearance: none; appearance: none; }
+:focus-visible { outline: 3px solid #f4d58d; outline-offset: 3px; }
+::selection { background: #c9c3b6; color: #10131f; }
