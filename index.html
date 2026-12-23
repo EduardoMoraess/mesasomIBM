@@ -1,44 +1,135 @@
+
 <!DOCTYPE html>
 <html lang="pt-BR">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+
   <meta name="theme-color" content="#10131f">
   <meta name="description" content="Mesa de som para controlar os efeitos sonoros da apresentação.">
+
   <title>Mesa de Som | Sonoplastia</title>
+
+  <!-- Fontes -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700;800&family=Instrument+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link
+    href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700;800&family=Instrument+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  >
+
+  <!-- Estilos CSS -->
   <link rel="stylesheet" href="src/css/variaveis.css">
   <link rel="stylesheet" href="src/css/style.css">
-  <script src="src/j/app." defer></script>
+
+  <!-- JavaScript -->
+  <script src="src/js/app.js" defer></script>
 </head>
+
 <body>
+
+  <!-- Cabeçalho -->
   <header class="topo">
     <div class="topo-conteudo">
-      <div class="marca"><span class="marca-icone" aria-hidden="true">♫</span><span>SONOPLASTIA <span class="marca-ponto">/ AO VIVO</span></span></div>
+
+      <div class="marca">
+        <span class="marca-icone" aria-hidden="true">♫</span>
+
+        <span>
+          SONOPLASTIA
+          <span class="marca-ponto">/ AO VIVO</span>
+        </span>
+      </div>
+
       <div class="titulo-linha">
-        <div><p class="sobretitulo">PAINEL DE CONTROLE</p><h1>Mesa de som</h1><p class="introducao">Todos os efeitos da apresentação em um só lugar.</p></div>
-        <div class="status-geral"><span class="status-led" aria-hidden="true"></span><span id="status-geral">Sistema pronto</span></div>
+
+        <div>
+          <p class="sobretitulo">PAINEL DE CONTROLE</p>
+
+          <h1>Mesa de som</h1>
+
+          <p class="introducao">
+            Todos os efeitos da apresentação em um só lugar.
+          </p>
+        </div>
+
+        <div class="status-geral">
+          <span class="status-led" aria-hidden="true"></span>
+          <span id="status-geral">Sistema pronto</span>
+        </div>
+
       </div>
     </div>
   </header>
 
+  <!-- Conteúdo principal -->
   <main class="conteudo">
-    <section class="secao-cabecalho" aria-label="Efeitos sonoros">
-      <div><p class="sobretitulo">BIBLIOTECA DE ÁUDIO</p><h2>Faixas da apresentação <span id="contador-faixas">08</span></h2></div>
-      <p class="instrucao">Toque em <strong>Começar</strong> para reproduzir. Você pode combinar efeitos.</p>
-    </section>
-    <section id="grade" class="grade" aria-label="Lista de efeitos sonoros" aria-live="polite"></section>
 
-    <section class="erro">ERROR:items not found</section>
+    <section class="secao-cabecalho" aria-label="Efeitos sonoros">
+
+      <div>
+        <p class="sobretitulo">BIBLIOTECA DE ÁUDIO</p>
+
+        <h2>
+          Faixas da apresentação
+          <span id="contador-faixas">00</span>
+        </h2>
+      </div>
+
+      <p class="instrucao">
+        Toque em <strong>Começar</strong> para reproduzir.
+        Você pode combinar efeitos.
+      </p>
+
+    </section>
+
+    <!-- Grade de efeitos sonoros -->
+    <section
+      id="grade"
+      class="grade"
+      aria-label="Lista de efeitos sonoros"
+      aria-live="polite"
+    >
+    </section>
+
   </main>
 
+  <!-- Controles inferiores -->
   <footer class="dock">
+
     <div class="dock-inner">
-      <label class="volume" for="volume-geral"><span class="volume-topo"><span>VOLUME GERAL</span><output id="valor-volume" for="volume-geral">100%</output></span><input id="volume-geral" type="range" min="0" max="1" step="0.01" value="1"></label>
-      <button id="parar-tudo" type="button"><span aria-hidden="true">■</span> Parar tudo</button>
+
+      <label class="volume" for="volume-geral">
+
+        <span class="volume-topo">
+          <span>VOLUME GERAL</span>
+
+          <output id="valor-volume" for="volume-geral">
+            100%
+          </output>
+        </span>
+
+        <input
+          id="volume-geral"
+          type="range"
+          min="0"
+          max="1"
+          step="0.01"
+          value="1"
+        >
+
+      </label>
+
+      <button id="parar-tudo" type="button">
+        <span aria-hidden="true">■</span>
+        Parar tudo
+      </button>
+
     </div>
+
   </footer>
+
 </body>
 </html>
