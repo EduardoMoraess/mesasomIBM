@@ -66,3 +66,5 @@ h1 { margin-bottom:5px; font:800 clamp(2.3rem,6vw,3.7rem)/1 var(--fonte-titulo);
 @media(max-width:900px){.grade{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:560px){.topo-conteudo,.conteudo,.dock-inner{width:calc(100% - 28px)}.topo-conteudo{padding-top:18px}.titulo-linha{align-items:flex-start;flex-direction:column;margin-top:27px}.status-geral{margin:0}.secao-cabecalho{align-items:flex-start;flex-direction:column;gap:8px}.instrucao{text-align:left}.grade{grid-template-columns:1fr;gap:11px}.pad{padding:17px}.cena{min-height:0}.dica{min-height:0}.controles button{min-height:46px;font-size:.84rem}.dock-inner{gap:12px}#parar-tudo{padding-inline:13px;white-space:nowrap}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation:none!important;transition:none!important}}
+
+.erro{color:red;}
